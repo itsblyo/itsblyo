@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="./img/itsblyo-home.jpg" alt="Banner" width="100%" />
-</div>
+<!-- <div align="center">
+  <img src="./img/itsblyodev.png" alt="Banner" width="100%" />
+</div> -->
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=itsblyo&label=Profile%20views&color=ff00ff&style=flat" alt="itsblyo" />
