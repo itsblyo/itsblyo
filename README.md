@@ -37,7 +37,7 @@
 
 ##  Languages & Tools
 
-> Technologies I work with and keep learning every day
+> Technologies I work with and keep learning every day...
 
 <table>
   <tr>
