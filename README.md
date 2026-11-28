@@ -35,7 +35,7 @@
 
 <br>
 
-## 🛠️ Languages & Tools
+##  Languages & Tools
 
 > Technologies I work with and keep learning every day
 
