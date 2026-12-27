@@ -37,38 +37,22 @@ I'm **Pablo Aldair Rosas Ramirez**, a full stack developer from Piura, Peru, and
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://itsblyo.com/proyectos/fospibay/"><img src="./assets/projects/fospibay.webp" width="100%" alt="FOSPIBAY website on desktop and mobile"></a>
-      <h3>FOSPIBAY</h3>
-      <p>Institutional portal for a social development fund, with open calls, transparency reports, an AI assistant and its own admin panel.</p>
-      <p><strong>In production</strong> · <a href="https://fospibay.org.pe/">Live site</a> · <a href="https://itsblyo.com/proyectos/fospibay/">Case study</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://itsblyo.com/proyectos/amacafe/"><img src="./assets/projects/amacafe.webp" width="100%" alt="AMACAFE website on desktop and mobile"></a>
-      <h3>AMACAFE</h3>
-      <p>Website in five languages for a company of women coffee growers who export specialty coffee, managed from a single panel.</p>
-      <p><strong>In production</strong> · <a href="https://amacafeperu.pe/es">Live site</a> · <a href="https://itsblyo.com/proyectos/amacafe/">Case study</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://itsblyo.com/proyectos/punto-de-venta/"><img src="./assets/projects/punto-de-venta.webp" width="100%" alt="Point of sale system on desktop and mobile"></a>
-      <h3>Point of Sale</h3>
-      <p>Sales, cash register, inventory, production and electronic invoicing for one or many stores. It keeps selling when the internet goes down.</p>
-      <p><strong>In use</strong> · <a href="https://sechuramujer.pe/">Live site</a> · <a href="https://itsblyo.com/proyectos/punto-de-venta/">Case study</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://itsblyo.com/proyectos/nacar/"><img src="./assets/projects/nacar.webp" width="100%" alt="Nácar 3D cake designer on desktop and mobile"></a>
-      <h3>Nácar</h3>
-      <p>Web design for a fictional pastry shop, with a 3D designer where you build your cake tier by tier and see an estimated price.</p>
-      <p><strong>Design concept</strong> · <a href="https://pasteleria.itsblyo.com/">Live demo</a> · <a href="https://itsblyo.com/proyectos/nacar/">Case study</a></p>
-    </td>
-  </tr>
-</table>
+The full story of each project lives on **[itsblyo.com](https://itsblyo.com)**: what it does, how it looks on every screen and how it works inside.
 
-<div align="center"><a href="https://itsblyo.com/proyectos/"><strong>See all projects on itsblyo.com →</strong></a></div>
+<div align="center">
+
+<a href="https://itsblyo.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/web/home-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/web/home-light.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/web/home-dark-motion.webp"><img src="./assets/web/home-light-motion.webp" width="100%" alt="Home page of itsblyo.com"></picture></a>
+
+<a href="https://itsblyo.com/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/web/services-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/web/services-light.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/web/services-dark-motion.webp"><img src="./assets/web/services-light-motion.webp" width="49%" alt="What I can build, shown layer by layer"></picture></a>
+<a href="https://itsblyo.com/proyectos/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/web/projects-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/web/projects-light.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/web/projects-dark-motion.webp"><img src="./assets/web/projects-light-motion.webp" width="49%" alt="Project gallery on itsblyo.com"></picture></a>
+<a href="https://itsblyo.com/proyectos/fospibay/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/web/fospibay-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/web/fospibay-light.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/web/fospibay-dark-motion.webp"><img src="./assets/web/fospibay-light-motion.webp" width="49%" alt="FOSPIBAY project page"></picture></a>
+<a href="https://itsblyo.com/proyectos/punto-de-venta/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/web/point-of-sale-dark.webp"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/web/point-of-sale-light.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/web/point-of-sale-dark-motion.webp"><img src="./assets/web/point-of-sale-light-motion.webp" width="49%" alt="Point of Sale project page"></picture></a>
+
+<br>
+
+<a href="https://itsblyo.com/proyectos/"><img src="./assets/links/all-projects.svg" height="50" alt="View all projects on itsblyo.com"></a>
+
+</div>
 
 ## Open source
 
