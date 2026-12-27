@@ -1,197 +1,138 @@
-<!-- <div align="center">
-  <img src="./img/itsblyodev.png" alt="Banner" width="100%" />
-</div> -->
-
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=itsblyo&label=Profile%20views&color=ff00ff&style=flat" alt="itsblyo" />
-</p>
-
-<!-- ===== JAPONÉS ARRIBA ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto+Slab&color=82d9d0&size=30&center=true&vCenter=true&width=650&lines=パブロ・ロサスです;バックエンド開発者;Spring+Boot;Next.js+%26+Nest.js;よろしくお願いします！"
-       alt="Japanese text: Pablo Rosas R., Backend Developer, Spring Boot, Next.js & Nest.js" />
-</p>
-
-<!-- ===== INGLÉS DEBAJO ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto+Slab&color=B1F5D8&size=30&center=true&vCenter=true&width=700&lines=Welcome+to+my+profile;Hi%2C+I'm+Pablo+Rosas+R.;Backend+Developer+in+Java;Spring+Boot;Next.js+%26+Nest.js"
-       alt="Welcome to my profile, Hi, I'm Pablo Rosas R., Backend Developer in Java, Spring Boot, Next.js & Nest.js" />
-</p>
-
 <div align="center">
 
-  <p align="center">
-    <a href="mailto:rosasramirez753@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-    </a>
-    <a href="https://www.linkedin.com/in/pablo-rosas-dev/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="#" target="_blank">
-      <img src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=X&logoColor=white" />
-    </a>
-  </p>
+<a href="https://itsblyo.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Pablo Aldair Rosas Ramirez, Full Stack Developer. itsblyo.com">
+  </picture>
+</a>
+
+<br>
+
+<!-- 日本語 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing/ja-dark.svg">
+  <img src="./assets/typing/ja-light.svg" alt="パブロ・ロサスです。フルスタック開発者。Spring Boot, Next.js & Nest.js。よろしくお願いします！">
+</picture>
+<br>
+<!-- English -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing/en-dark.svg">
+  <img src="./assets/typing/en-light.svg" alt="Welcome to my profile. Hi, I'm Pablo Rosas R., Full Stack Developer. Spring Boot, Next.js & Nest.js">
+</picture>
+
+<br>
+
+<a href="https://itsblyo.com/proyectos/"><img src="./assets/links/projects.svg" height="38" alt="View projects"></a>
+<a href="https://www.linkedin.com/in/itsblyo"><img src="./assets/links/linkedin.svg" height="38" alt="LinkedIn"></a>
+<a href="https://x.com/itsblyo"><img src="./assets/links/x.svg" height="38" alt="X / Twitter"></a>
+<a href="https://instagram.com/itsblyo"><img src="./assets/links/instagram.svg" height="38" alt="Instagram"></a>
+<a href="mailto:rosasramirez753@gmail.com"><img src="./assets/links/email.svg" height="38" alt="Email me"></a>
+
 </div>
 
 <br>
 
-## 🛠️ Languages & Tools
+I'm **Pablo Aldair Rosas Ramirez**, a full stack developer from Piura, Peru, and the founder of **[itsblyo](https://itsblyo.com)**. I build web systems end to end, from the database and the API to the screen people use every day. Several of them are running in real businesses and institutions, and I keep supporting them after launch.
 
-> Technologies I work with and keep learning every day
+## Selected work
 
 <table>
   <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="Spring" />
-      <br><strong>Spring</strong>
+    <td width="50%" valign="top">
+      <a href="https://itsblyo.com/proyectos/fospibay/"><img src="./assets/projects/fospibay.webp" width="100%" alt="FOSPIBAY website on desktop and mobile"></a>
+      <h3>FOSPIBAY</h3>
+      <p>Institutional portal for a social development fund, with open calls, transparency reports, an AI assistant and its own admin panel.</p>
+      <p><strong>In production</strong> · <a href="https://fospibay.org.pe/">Live site</a> · <a href="https://itsblyo.com/proyectos/fospibay/">Case study</a></p>
     </td>
-    <td align="center" width="96">
-      <img src="./gif/java.gif" height="40" alt="Java" />
-      <br><strong>Java</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" alt="NestJS" />
-      <br><strong>NestJS</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
-      <br><strong>Next.js</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-      <br><strong>PostgreSQL</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
-      <br><strong>Docker</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br><strong>Git</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-      <br><strong>GitHub</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" />
-      <br><strong>Linux</strong>
+    <td width="50%" valign="top">
+      <a href="https://itsblyo.com/proyectos/amacafe/"><img src="./assets/projects/amacafe.webp" width="100%" alt="AMACAFE website on desktop and mobile"></a>
+      <h3>AMACAFE</h3>
+      <p>Website in five languages for a company of women coffee growers who export specialty coffee, managed from a single panel.</p>
+      <p><strong>In production</strong> · <a href="https://amacafeperu.pe/es">Live site</a> · <a href="https://itsblyo.com/proyectos/amacafe/">Case study</a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-      <br><strong>JavaScript</strong>
+    <td width="50%" valign="top">
+      <a href="https://itsblyo.com/proyectos/punto-de-venta/"><img src="./assets/projects/punto-de-venta.webp" width="100%" alt="Point of sale system on desktop and mobile"></a>
+      <h3>Point of Sale</h3>
+      <p>Sales, cash register, inventory, production and electronic invoicing for one or many stores. It keeps selling when the internet goes down.</p>
+      <p><strong>In use</strong> · <a href="https://sechuramujer.pe/">Live site</a> · <a href="https://itsblyo.com/proyectos/punto-de-venta/">Case study</a></p>
     </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-      <br><strong>TypeScript</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-      <br><strong>React</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-      <br><strong>Node.js</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br><strong>HTML</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
-      <br><strong>CSS</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" />
-      <br><strong>Bootstrap</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
-      <br><strong>MySQL</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
-      <br><strong>Postman</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="65" height="65" />
-      <br><strong>REST API</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
-      <br><strong>VS Code</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" />
-      <br><strong>Figma</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="40" alt="WordPress" />
-      <br><strong>WordPress</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="NPM" />
-      <br><strong>NPM</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="40" alt="Markdown" />
-      <br><strong>Markdown</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="Canva" />
-      <br><strong>Canva</strong>
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="Trello" />
-      <br><strong>Trello</strong>
+    <td width="50%" valign="top">
+      <a href="https://itsblyo.com/proyectos/nacar/"><img src="./assets/projects/nacar.webp" width="100%" alt="Nácar 3D cake designer on desktop and mobile"></a>
+      <h3>Nácar</h3>
+      <p>Web design for a fictional pastry shop, with a 3D designer where you build your cake tier by tier and see an estimated price.</p>
+      <p><strong>Design concept</strong> · <a href="https://pasteleria.itsblyo.com/">Live demo</a> · <a href="https://itsblyo.com/proyectos/nacar/">Case study</a></p>
     </td>
   </tr>
 </table>
 
-## About Me
+<div align="center"><a href="https://itsblyo.com/proyectos/"><strong>See all projects on itsblyo.com →</strong></a></div>
 
-<br>
+## Open source
+
+Personal projects where I work through hard backend problems. The Java systems run with Docker, and each README explains the decisions behind them.
+
+| Project | What it solves | Built with |
+| :-- | :-- | :-- |
+| **[AndesPay](https://github.com/itsblyo/andespay)** | Orders and payments that never charge twice or oversell | Spring Boot, Kafka, Redis |
+| **[KuskaCred](https://github.com/itsblyo/kuskacred)** | Credit decisions that stay recorded and explainable | Event sourcing, CQRS, RabbitMQ |
+| **[RutAndina](https://github.com/itsblyo/rutandina)** | Last-mile delivery with live driver tracking | gRPC, WebFlux, Redis |
+| **[TurnoSalud](https://github.com/itsblyo/turnosalud)** | Medical appointments with encrypted patient data | Hexagonal architecture, Keycloak |
+| **[Vigía](https://github.com/itsblyo/vigia)** | Card fraud detection in real time | Kafka Streams, PostgreSQL |
+| **[Source Sanitizer](https://github.com/itsblyo/source-sanitizer)** | Finds and removes unwanted characters in code | TypeScript, VS Code API |
+
+## Stack
 
 <table>
   <tr>
-    <td width="65%" align="center" valign="middle">
-      <p style="max-width: 600px; margin: 0 auto; font-size: 1.05em; line-height: 1.8; text-align: justify;">
-        Hi, I'm <strong>Pablo Aldair Rosas Ramirez</strong>, a passionate <strong>Backend Developer</strong> with expertise in <strong>Java</strong>, <strong>Spring Boot</strong>, and <strong>REST APIs</strong>. I also work with <strong>NestJS</strong> and <strong>Next.js</strong> to build full-stack solutions. I specialize in creating scalable, secure, and high-performance applications that drive business solutions.
-      </p>
+    <td width="50%" valign="top">
+      <strong>Backend</strong><br><br>
+      <img src="./assets/icons/java.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/spring.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/nestjs.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/nodejs.svg" height="30" alt="">
+      <br>Java, Spring Boot, NestJS, Node.js
     </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="./img/Dev.jpg" alt="Dev Image" style="max-width: 100%; height: auto; border-radius: 12px; max-width: 200px;" />
+    <td width="50%" valign="top">
+      <strong>Frontend</strong><br><br>
+      <img src="./assets/icons/nextjs.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/react.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/typescript.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/javascript.svg" height="30" alt="">
+      <br>Next.js, React, TypeScript, JavaScript
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Data</strong><br><br>
+      <img src="./assets/icons/postgresql.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/mysql.svg" height="30" alt="">
+      <br>PostgreSQL, MySQL
+    </td>
+    <td width="50%" valign="top">
+      <strong>Tools</strong><br><br>
+      <img src="./assets/icons/docker.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/git.svg" height="30" alt="">&nbsp;
+      <img src="./assets/icons/linux.png" height="30" alt="">&nbsp;
+      <img src="./assets/icons/figma.svg" height="30" alt="">
+      <br>Docker, Git, Linux, Figma
     </td>
   </tr>
 </table>
 
-<br clear="both">
-
-## Contribution Snake
-
-<br>
+## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsblyo/itsblyo/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsblyo/itsblyo/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/itsblyo/itsblyo/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsblyo/itsblyo/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/itsblyo/itsblyo/output/github-snake.svg" width="100%" alt="Snake eating my GitHub contributions">
 </picture>
 
-## GitHub Stats
+<br><br>
 
-<div>
-  <p align="center">
-    <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-      <img width="100%" alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=itsblyo&theme=tokyo-night&hide_border=true">
-    </a>
-  </p>
-  <p align="center">
-    <a href="https://github-readme-streak-stats.herokuapp.com">
-      <img width="60%" alt="Streak Stats" src="https://github-readme-streak-stats.herokuapp.com/?user=itsblyo&theme=tokyonight&hide_border=true&date_format=%5BY%20%5DM%20j">
-    </a>
-  </p>
+<div align="center">
+
+**Have something in mind?** Tell me about it at **[itsblyo.com/contacto](https://itsblyo.com/contacto/)**
+
 </div>
